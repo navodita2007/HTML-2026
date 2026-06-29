@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Level-3</title>
+</head>
+<body>
+    <form>
+    <label for="vol">Select your volume level : </label>
+    <input type="range" id="vol" min="0" max="100" name="vol" step="10" value="70">  <!-- also,  min="10" is possible  --> <!-- to increase the data
+     in terms of fixed value, we can use step attribute in range method -->
+        <!-- Also, we can use "value" attribute to make a default value, here default value="70" -->
+
+         <br>
+         <label for="feedback">please give your valuable feedback :</label>
+    <textarea id="feedback" name="feedback" placeholder="write your feedback here"></textarea>
+
+        <!-- Can also write attributes rows="5" cols="100" in <textarea> opening tag. By default rows="2", cols="10"-->
+    <button>Submit</button>
+    </form>
+</body>
+</html>
+

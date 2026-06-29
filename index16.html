@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Level-3</title>
+</head>
+<body>
+    <form action="/server">
+        <input type="checkbox" id="age" name="age" checked/>
+        <label for="age">I am 18+</label>
+        <div>
+            <input type="radio" name="fruit" id="apple"  value="apple"> 
+            <label for="apple">apple</label>
+            <input type="radio" name="fruit" id="mango" value="mango">  
+            <label for="mango">mango</label>
+            <input type="radio" name="fruit" id="grapes" value="grapes">  
+            <label for="grapes">grapes</label>
+            <!-- when value of "name" attribute is same i.e., name="fruit" in all <input> tag then that means we have grouped multiple radio
+              buttons together. practically it means we can't select more than one option-->
+              
+             <!-- to send the data into url that is, which option was checked into radio button, for that, we use "value" attribute-->
+
+             <!-- file:///server?age=on&fruit=on    without "value" attribute -->
+              <!-- file:///server?age=on&fruit=apple    with "value" attribute -->
+               <!--  file:///server?age=on&fruit=mango   with "value" attribute -->
+                 <!--  file:///server?age=on&fruit=grapes   with "value" attribute -->
+                  <!-- in url, we know that information is passed in the form of name=value format -->
+                  <!-- the value of "value" attribute should be same as text b/w opening and closing <label> tag-->
+
+                 <!--  file:///server?age=on&fruit1=apple&fruit2=mango&fruit3=grapes  -> when value of "name" attribute is not same
+                    in all <input> tag, that is, name="fruit1" name="fruit2" name="fruit3". In this case we can select all options
+                    in radio button(in web page) because values of "name" attributes(in html code) are all different -->
+        </div>
+
+        <br>
+
+        <div>
+            Choose your subjects :
+            <!-- we can also group checkboxes -->
+        <input type="checkbox" id="math" name="sub" value="math"/>
+         <label for="math"> math </label>
+        <input type="checkbox" id="science" name="sub" value="sci" />
+         <label for="science"> science </label>
+        <input type="checkbox" id="english" name="sub" value="eng"/>
+         <label for="english"> english </label>
+        </div>
+            <!-- the value of "name" attribute must be same, in all input tags, to group the checkboxes together -->
+          <!--  file:///server?age=on&fruit=grapes&sub=on&sub=on&sub=on  before value attribute -->
+            <!-- file:///server?age=on&fruit=mango&sub=math&sub=sci&sub=eng  after value attribute -->
+             <!-- even after grouping the checkboxes I can select the multiple checkboxes which was not possible in radio button-->
+        <button>submit</button>
+    </form>
+</body>
+</html>
